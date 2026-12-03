@@ -1,0 +1,8 @@
+torch
+torchvision
+shiny
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
