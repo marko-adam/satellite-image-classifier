@@ -2,7 +2,7 @@
 
 A deep learning web application that classifies satellite imagery into 10 distinct land-use and land-cover categories. Built with a custom Convolutional Neural Network (CNN) in **PyTorch** achieving **98% accuracy**, evaluated with a **Confusion Matrix**, and deployed as an interactive web interface using **Shiny for Python**.
 
-![App Demo](assets/demo_screenshot.jpg)
+![App Demo](assets/demo_screenshot.png)
 
 ## ✨ Features
 - **High-Accuracy Classification:** Trained on 10 satellite land-cover classes with balanced class weights.
